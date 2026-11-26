@@ -1,8 +1,8 @@
 # Yisong Zhao
 
-**MSc Creative Computing · University of the Arts London**
+**Master of Science, Creative Computing · University of the Arts London**
 
-**HCI · Human Centred AI · Multisensory & Embodied Interaction · Machine Learning · Gamified Interaction · VR**
+**HCI · Human Centred AI · Multisensory & Embodied Interaction · Machine Learning · VR/XR**
 
 ## Explore My Work
 
